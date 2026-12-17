@@ -1,0 +1,7 @@
+食話實說｜修改版 02・網站上線準備版
+
+1. 解壓縮後可直接開啟 index.html 預覽。原創影片由同一資料夾的 huahua-microwave.mp4 提供，不需要訪客選取檔案。
+2. 正式部署時，請將 index.html 與 huahua-microwave.mp4 一起上傳至網站主機的同一公開目錄；不可只上傳 HTML。建議 HTTPS，主機需正確提供 video/mp4 與 HTTP Range 請求（方便跳轉）。
+3. 開啟網站網址後進入「衛教影片」，確認影片能播放、跳轉章節與累積學習護照觀看進度。YouTube 連結為替代觀看方式，外部觀看不計入護照。
+4. 本機 HTTP 預覽：在此資料夾開啟 PowerShell，輸入 python -m http.server 8000，再開啟 http://localhost:8000/ 。
+5. 學習護照與獎勵保存在此瀏覽器，無跨裝置同步。此版本尚未部署至公開網站。
